@@ -1,4 +1,6 @@
-This page contains information for the current stable, unless otherwise indicated.
+This page contains development and support statuses for various components.
+
+All information is for the current stable, unless otherwise indicated.
 
 Table of Contents:
 
