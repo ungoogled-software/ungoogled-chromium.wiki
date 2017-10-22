@@ -1,6 +1,6 @@
 This page contains development and support statuses for various components.
 
-All information is for the current stable, unless otherwise indicated.
+All information is for the stable version **58.0.3029.110-1**, unless otherwise indicated.
 
 Table of Contents:
 
