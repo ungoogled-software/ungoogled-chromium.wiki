@@ -1,6 +1,6 @@
 This page contains development and support statuses for various components.
 
-All information is for the stable version **58.0.3029.110-1**, unless otherwise indicated.
+**PLEASE NOTE**: All information in this document is for version **62.0.3202.94-1**, unless otherwise indicated.
 
 Table of Contents:
 
@@ -21,11 +21,12 @@ TODO
 Some notes about the status of `utilikit` configuration types (which are directly used, not inherited):
 
 * `archlinux` - **Broken**. Platform needs development.
-* `debian_stretch` - Working
+* `debian_stretch` - **Working**
 * `linux_conservative` - **Unknown**. Needs testing and development.
 * `linux_official` - **Unknown**. Needs testing and development.
-* `macos` - Working
-* `windows` - **Broken**. Platform needs development.
+* `macos` - **Broken**. See [#291](//github.com/Eloston/ungoogled-chromium/issues/291)
+* `opensuse` - **Unknown**. Needs testing and development.
+* `windows` - **Broken**. Support needs to be re-added. See [#215](//github.com/Eloston/ungoogled-chromium/issues/215)
 
 ## Packaging types
 
