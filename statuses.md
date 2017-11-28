@@ -35,7 +35,7 @@ Some notes about the status of `utilikit` configuration types (which are directl
 Some notes about the status of packaging types:
 
 * `debian` - See subtypes
-    * `conservative` - Working, but maybe not all platforms.
+    * `conservative` - **Broken**. Being rewritten as a patch for #248.
     * `standard` - Working
 * `linux_official` - Depends on the `linux_official` utilikit configuration type.
 * `linux_simple` - Working
