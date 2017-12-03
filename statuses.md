@@ -12,8 +12,6 @@ Table of Contents:
 
 Official platform support is mostly determined by `utilikit` configuration types. As such, each config type is labeled with their target platforms.
 
-* It should be noted that `linux_portable` is for 
-
 Config types may also have an associated packaging type.
 
 ## utilikit configuration types
