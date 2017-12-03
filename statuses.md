@@ -25,7 +25,7 @@ Brief statuses of `utilikit` config types:
 * `linux_conservative` (for any Linux system. Will be renamed `linux_portable`) - **Broken**. Needs testing and development.
     * NOTE: This config type is not optimized for any specific Linux distribution. It is designed for maximum compatibility and portability, unlike config types for specific distributions.
 * `linux_official` - **Broken**. Will be removed. 
-* `macos` (for macOS) - **Broken**. See [#291](//github.com/Eloston/ungoogled-chromium/issues/291)
+* `macos` (for macOS) - **Update in progress**. See [the 62.x.x.x milestone](//github.com/Eloston/ungoogled-chromium/milestone/5) for issues with macOS. After the issues are resolved, a build will be published.
 * `opensuse` (for openSUSE) - **Unknown**. Needs testing and development.
 * `windows` (for Windows) - **Broken**. Support needs to be re-added. See [#215](//github.com/Eloston/ungoogled-chromium/issues/215)
 
