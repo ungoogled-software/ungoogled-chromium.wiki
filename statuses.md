@@ -1,6 +1,6 @@
 This page contains development and support statuses for various components.
 
-**PLEASE NOTE**: All information in this document is for version **62.0.3202.94-1**, unless otherwise indicated.
+**PLEASE NOTE**: All information in this document is for version **62.0.3202.94-2**, unless otherwise indicated.
 
 Table of Contents:
 
@@ -22,10 +22,9 @@ Brief statuses of `utilikit` config types:
 
 * `archlinux` (for Arch Linux)- **Broken**. Platform needs development. [See Issue #44](//github.com/Eloston/ungoogled-chromium/issues/44)
 * `debian_stretch` (for Debian 9.0) - **Working**
-* `linux_conservative` (for any Linux system. Will be renamed `linux_portable`) - **Broken**. Needs testing and development.
+* `linux_portable` (for any Linux system) - **Partially broken**. It may work on some platforms, but it still needs more testing and development.
     * NOTE: This config type is not optimized for any specific Linux distribution. It is designed for maximum compatibility and portability, unlike config types for specific distributions.
-* `linux_official` - **Broken**. Will be removed. 
-* `macos` (for macOS) - **Update in progress**. See [the 62.x.x.x milestone](//github.com/Eloston/ungoogled-chromium/milestone/5) for issues with macOS. After the issues are resolved, a build will be published.
+* `macos` (for macOS) - **Working, but see following note**. NOTE: Building on SDK 10.13 is currently broken due to an upstream bug. See [this comment](https://github.com/Eloston/ungoogled-chromium/issues/313#issuecomment-352272874) for more details. 
 * `opensuse` (for openSUSE) - **Unknown**. Needs testing and development.
 * `windows` (for Windows) - **Broken**. Support needs to be re-added. See [#215](//github.com/Eloston/ungoogled-chromium/issues/215)
 
