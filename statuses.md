@@ -1,6 +1,6 @@
 This page contains development and support statuses for various components.
 
-**PLEASE NOTE**: All information in this document is for version **64.0.3282.186-1**, unless otherwise indicated.
+**PLEASE NOTE**: All information in this document is for version **65.0.3325.181-1**, unless otherwise indicated.
 
 Table of Contents:
 
@@ -28,8 +28,8 @@ Brief statuses of base bundles:
 * `linux_portable` (for any Linux system) - **Working**
     * NOTE: This config type is not optimized for any specific Linux distribution. It is designed for maximum compatibility and portability, unlike config types for specific distributions.
 * `macos` (for macOS) - **Working**
-* `opensuse` (for openSUSE) - **Working**, but needs documentation. See [#336](https://github.com/Eloston/ungoogled-chromium/issues/336).
-* `windows` (for Microsoft Windows) - **Broken**. Support needs to be re-added. See [#215](//github.com/Eloston/ungoogled-chromium/issues/215) (FYI, the issue is currently not viewable on the Desktop GitHub website, but works on the Mobile version).
+* `opensuse` (for openSUSE) - **Working**
+* `windows` (for Microsoft Windows) - **Working**
 
 ## Packaging types
 
@@ -40,6 +40,8 @@ Some notes about the status of packaging types (see explanations in [DESIGN.md](
 * `archlinux` - **Working**
 * `debian` - Flavor support statuses:
     * `minimal` - **Working**
-    * `standard` - **Working**
+    * `stretch` - **Working**
+    * `buster` - **Untested**, but it won't be useful until a Debian buster base bundle is added.
 * `linux_simple` - **Working**
 * `macos` - **Working**
+* `windows` - **Working**
