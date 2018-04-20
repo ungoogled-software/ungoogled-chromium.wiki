@@ -1,6 +1,6 @@
 This page contains development and support statuses for various components.
 
-**PLEASE NOTE**: All information in this document is for version **65.0.3325.181-1**, unless otherwise indicated.
+**PLEASE NOTE**: All information in this document is for version **65.0.3325.181-2**, unless otherwise indicated.
 
 Table of Contents:
 
