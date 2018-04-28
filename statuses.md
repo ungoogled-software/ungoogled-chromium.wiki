@@ -27,7 +27,7 @@ Brief statuses of base bundles:
 * `debian_stretch` (for Debian 9.0) - **Working**
 * `linux_portable` (for any Linux system) - **Working**
     * NOTE: This config type is not optimized for any specific Linux distribution. It is designed for maximum compatibility and portability, unlike config types for specific distributions.
-* `macos` (for macOS) - **Working**
+* `macos` (for macOS) - **BROKEN**: A change in this revision broke a patch. This has been fixed in 66 which will be released soon.
 * `opensuse` (for openSUSE) - **Working**
 * `windows` (for Microsoft Windows) - **Working**
 
