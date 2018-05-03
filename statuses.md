@@ -1,6 +1,6 @@
 This page contains development and support statuses for various components.
 
-**PLEASE NOTE**: All information in this document is for version **65.0.3325.181-2**, unless otherwise indicated.
+**PLEASE NOTE**: All information in this document is for version **66.0.3359.139-1**, unless otherwise indicated.
 
 Table of Contents:
 
@@ -22,14 +22,14 @@ For more details, see [DESIGN.md](//github.com/Eloston/ungoogled-chromium/blob/d
 
 Brief statuses of base bundles:
 
-* `archlinux` (for Arch Linux) - **Working**
-* `ubuntu_artful` (for Ubuntu 17.10) - **Working**
+* `archlinux` (for Arch Linux) - **Untested**
 * `debian_stretch` (for Debian 9.0) - **Working**
+* `ubuntu_bionic` (for Ubuntu 18.04) - **Untested**
 * `linux_portable` (for any Linux system) - **Working**
     * NOTE: This config type is not optimized for any specific Linux distribution. It is designed for maximum compatibility and portability, unlike config types for specific distributions.
-* `macos` (for macOS) - **BROKEN**: A change in this revision broke a patch. This has been fixed in 66 which will be released soon.
-* `opensuse` (for openSUSE) - **Working**
-* `windows` (for Microsoft Windows) - **Working**
+* `macos` (for macOS) - **Working**
+* `opensuse` (for openSUSE) - **Untested**
+* `windows` (for Microsoft Windows) - **Untested**
 
 ## Packaging types
 
